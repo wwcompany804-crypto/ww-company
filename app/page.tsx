@@ -63,13 +63,18 @@ export default function WorldWideHomepage() {
       <div className="pointer-events-none fixed inset-0 z-[1] hidden md:block">
         <div
           id="cursor-glow"
-          className="absolute h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d4af37]/10 blur-3xl"
+          className="absolute h-20 w-20 -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#d4af37]/30 bg-[#d4af37]/10 blur-xl"
         />
       </div>
       <section className="relative min-h-screen flex items-center justify-center px-6 py-24 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.18),transparent_34%),radial-gradient(circle_at_bottom,rgba(25,72,126,0.55),transparent_45%)]" />
         <div className="absolute inset-0 opacity-[0.035] bg-[radial-gradient(circle_at_center,white_1px,transparent_1px)] bg-[size:18px_18px]" />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#050814]/15 via-transparent to-[#050814]/70" />
+        <img
+          src="/worldwide-globe.png"
+          alt="World Wide Background"
+          className="absolute inset-0 h-full w-full object-cover opacity-30 blur-[1px] scale-105"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#050814]/25 via-[#050814]/40 to-[#050814]/80" />
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -182,7 +187,7 @@ export default function WorldWideHomepage() {
 
       <section className="px-6 py-24">
         <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
-          <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-8">
+          <div className="group rounded-[2rem] border border-white/10 bg-white/[0.04] p-8 hover:bg-white/[0.07] hover:border-[#d4af37]/30 hover:shadow-[0_0_35px_rgba(212,175,55,0.12)] hover:scale-[1.025] transition-all duration-500">
             <Compass className="h-8 w-8 text-[#d4af37] mb-6" />
             <h3 className="text-2xl font-semibold mb-3">Vision</h3>
             <p className="text-white/65 leading-relaxed">
@@ -190,7 +195,7 @@ export default function WorldWideHomepage() {
             </p>
           </div>
 
-          <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-8">
+          <div className="group rounded-[2rem] border border-white/10 bg-white/[0.04] p-8 hover:bg-white/[0.07] hover:border-[#d4af37]/30 hover:shadow-[0_0_35px_rgba(212,175,55,0.12)] hover:scale-[1.025] transition-all duration-500">
             <Handshake className="h-8 w-8 text-[#d4af37] mb-6" />
             <h3 className="text-2xl font-semibold mb-3">Partnerships</h3>
             <p className="text-white/65 leading-relaxed">
@@ -198,7 +203,7 @@ export default function WorldWideHomepage() {
             </p>
           </div>
 
-          <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-8">
+          <div className="group rounded-[2rem] border border-white/10 bg-white/[0.04] p-8 hover:bg-white/[0.07] hover:border-[#d4af37]/30 hover:shadow-[0_0_35px_rgba(212,175,55,0.12)] hover:scale-[1.025] transition-all duration-500">
             <Globe2 className="h-8 w-8 text-[#d4af37] mb-6" />
             <h3 className="text-2xl font-semibold mb-3">Global Reach</h3>
             <p className="text-white/65 leading-relaxed">
@@ -225,16 +230,16 @@ export default function WorldWideHomepage() {
 
           <a
             href="mailto:wwcompany804@gmail.com"
-            className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-white/10 bg-white text-[#050814] px-10 py-5 font-semibold transition-all duration-500 hover:border-[#d4af37]/40 hover:shadow-[0_0_40px_rgba(212,175,55,0.25)]"
+            className="group relative inline-flex h-16 min-w-16 items-center justify-center overflow-hidden rounded-full border border-white/15 bg-white/95 px-6 text-[#050814] shadow-[0_0_30px_rgba(255,255,255,0.08)] transition-all duration-700 ease-out hover:min-w-[310px] hover:border-[#d4af37]/50 hover:bg-[#d4af37] hover:shadow-[0_0_45px_rgba(212,175,55,0.28)]"
           >
-            <span className="absolute inset-0 bg-[#d4af37] opacity-0 transition-all duration-500 group-hover:opacity-100" />
+            <span className="absolute inset-0 rounded-full bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.35),transparent_38%)] opacity-0 transition-opacity duration-700 group-hover:opacity-100" />
 
-            <span className="relative flex items-center gap-3 z-10">
-              <span className="text-2xl transition-all duration-500 group-hover:scale-125 group-hover:text-white">
+            <span className="relative z-10 flex items-center justify-center gap-3">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full text-2xl text-[#050814] transition-all duration-700 group-hover:scale-125 group-hover:text-white group-hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.9)]">
                 ⚡
               </span>
 
-              <span className="max-w-0 overflow-hidden whitespace-nowrap opacity-0 transition-all duration-500 group-hover:max-w-xs group-hover:opacity-100 text-white">
+              <span className="max-w-0 overflow-hidden whitespace-nowrap text-sm font-semibold tracking-wide text-[#0b2a4a] opacity-0 transition-all duration-700 group-hover:max-w-[240px] group-hover:opacity-100">
                 wwcompany804@gmail.com
               </span>
             </span>
